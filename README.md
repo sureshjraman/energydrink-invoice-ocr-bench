@@ -41,8 +41,10 @@ Keys: put them in `.env` (git-ignored) or paste them into the engine's settings 
 ## Run the UI
 
 ```bash
-streamlit run app.py
+.venv\Scripts\python -m streamlit run app.py     # or double-click run.bat
 ```
+
+Use the venv's Python as above: a plain `streamlit` command may pick up a global install without this repo's packages (`No module named 'rapidfuzz'`).
 
 1. In the sidebar, open each engine slot to switch it on or off, change its model, paste a key, or **➕ Add engine**. Several slots of the same type with different models (e.g. Claude Opus vs Haiku, or Qwen 3B vs 7B) are fine.
 2. Upload an invoice (PDF / PNG / JPG / TIFF), or pick a synthetic sample.
