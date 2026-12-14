@@ -14,7 +14,7 @@ from typing import Optional
 
 from pydantic import BaseModel, Field
 
-# Electrolit trade program codes (workbench `ProgramCode`).
+# ENERGYDRINK trade program codes (workbench `ProgramCode`).
 PROGRAM_TYPES = {
     "SCAN": "Scan / scan-based rebate paid per unit sold",
     "PURCH": "Purchase / off-invoice or bill-back allowance per unit bought",
@@ -55,7 +55,7 @@ LINE_FIELDS = ["retailer", "program_type", "period_from", "period_to", "units", 
 
 _program_list = "\n".join(f"- {k}: {v}" for k, v in PROGRAM_TYPES.items())
 
-EXTRACTION_PROMPT = f"""You are extracting data from a trade-promotion invoice billed to Electrolit.
+EXTRACTION_PROMPT = f"""You are extracting data from a trade-promotion invoice billed to ENERGYDRINK.
 Read every page and return a single JSON object with the invoice header and EVERY billed line.
 
 Rules:

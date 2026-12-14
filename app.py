@@ -20,7 +20,7 @@ from invoice_bench.runner import run_engines
 from invoice_bench.schema import HEADER_FIELDS, LINE_FIELDS, Invoice
 from invoice_bench.scoring import agreement, align_lines, field_equal, lines_sum_to_total, score
 
-st.set_page_config(page_title="Invoice OCR bench · Electrolit", layout="wide")
+st.set_page_config(page_title="Invoice OCR bench · ENERGYDRINK", layout="wide")
 SAMPLES = ROOT / "samples"
 LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 GOOD, BAD = "background-color: #e3f4e8", "background-color: #fbe4e4"
@@ -263,7 +263,7 @@ def main():
     init_slots()
     sidebar()
     st.title("Invoice OCR bench")
-    st.caption("Upload an Electrolit trade invoice, run several OCR / extraction engines side by side, and see which reads it "
+    st.caption("Upload an ENERGYDRINK trade invoice, run several OCR / extraction engines side by side, and see which reads it "
                "most accurately. Fields follow the Trade Spend Workbench spec RD-01: vendor, invoice no., date, total, "
                "and every line's retailer, program type, period, units, rate and amount.")
 

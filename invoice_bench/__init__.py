@@ -1,1 +1,1 @@
-"""Invoice OCR / extraction benchmark for Electrolit trade invoices."""
+"""Invoice OCR / extraction benchmark for ENERGYDRINK trade invoices."""

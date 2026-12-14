@@ -1,4 +1,4 @@
-"""Generate synthetic trade invoices billed to Electrolit, with ground-truth JSON.
+"""Generate synthetic trade invoices billed to ENERGYDRINK, with ground-truth JSON.
 
 All vendors and retailers are fictional; every page is watermarked SAMPLE.
 Three layouts, a multi-page packet, and two 'scanned' copies (rotation, blur, noise, JPEG).
@@ -25,7 +25,7 @@ from invoice_bench.document import Document  # noqa: E402
 
 OUT = ROOT / "samples"
 W, H = letter
-BILL_TO = "Electrolit USA"
+BILL_TO = "ENERGYDRINK USA"
 RETAILERS = ["FreshWay Grocery", "Northstar Pharmacy", "QuickStop Convenience", "Sunbelt Markets",
              "Harbor Foods", "ValuePlus Drug", "Pinecrest Grocers", "Cornerstone C-Store",
              "Bayview Supermarkets", "Redwood Food & Drug", "Summit Fuel Stops", "Lakeside Grocery Co-op"]

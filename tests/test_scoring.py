@@ -6,7 +6,7 @@ from invoice_bench.scoring import field_equal, lines_sum_to_total, score
 
 def inv(lines, **kw):
     base = dict(vendor_name="Metro Beverage Distributors LLC", invoice_number="MBD-1", invoice_date="2027-03-31",
-                bill_to="Electrolit USA", currency="USD", subtotal=None, tax=None, total=sum(l.amount for l in lines))
+                bill_to="ENERGYDRINK USA", currency="USD", subtotal=None, tax=None, total=sum(l.amount for l in lines))
     base.update(kw)
     return Invoice(lines=lines, **base)
 

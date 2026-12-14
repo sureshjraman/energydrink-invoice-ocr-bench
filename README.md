@@ -1,4 +1,4 @@
-# Electrolit invoice OCR bench
+# ENERGYDRINK invoice OCR bench
 
 Upload a trade invoice, run several OCR / extraction engines on it **side by side** (columns A, B, C, …), and measure **how accurately each one reads it**.
 
@@ -24,8 +24,8 @@ Add your own engine by subclassing `Engine` in `invoice_bench/engines/` and list
 ## Setup
 
 ```bash
-git clone https://github.com/sureshjraman/electrolit-invoice-ocr-bench.git
-cd electrolit-invoice-ocr-bench
+git clone https://github.com/sureshjraman/energydrink-invoice-ocr-bench.git
+cd energydrink-invoice-ocr-bench
 python -m venv .venv
 .venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
@@ -75,7 +75,7 @@ Code: `invoice_bench/scoring.py`. Tests: `pytest`.
 
 ## Sample invoices
 
-`samples/` holds synthetic invoices billed to Electrolit by **fictional** vendors and retailers, each with ground truth, watermarked SAMPLE. Regenerate with `python scripts/make_samples.py`.
+`samples/` holds synthetic invoices billed to ENERGYDRINK by **fictional** vendors and retailers, each with ground truth, watermarked SAMPLE. Regenerate with `python scripts/make_samples.py`.
 
 | File | What it tests |
 |---|---|
@@ -85,7 +85,7 @@ Code: `invoice_bench/scoring.py`. Tests: `pytest`.
 | 04_distributor_wrapped_tax.pdf | Retailer names wrapping onto 2 lines, sales tax |
 | 05 / 06 *_scanned.jpg | Scanned copies of 01 and 02: skew, blur, noise, JPEG artefacts |
 
-These are deliberately easier than real packets (40–60 pages with emails and images). **Run the bench on real Electrolit packets before drawing conclusions**: keep them in `private_invoices/` (git-ignored), never commit them.
+These are deliberately easier than real packets (40–60 pages with emails and images). **Run the bench on real ENERGYDRINK packets before drawing conclusions**: keep them in `private_invoices/` (git-ignored), never commit them.
 
 ## Layout
 
