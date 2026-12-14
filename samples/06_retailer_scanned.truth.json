@@ -1,0 +1,72 @@
+{
+  "vendor_name": "Northstar Pharmacy Corp.",
+  "invoice_number": "NSP-BB-55821",
+  "invoice_date": "2027-02-26",
+  "bill_to": "Electrolit USA",
+  "currency": "USD",
+  "subtotal": 5075.65,
+  "tax": null,
+  "total": 5075.65,
+  "lines": [
+    {
+      "retailer": "Harbor Foods",
+      "description": "625ml sell-in allowance",
+      "program_type": "SELL",
+      "period_from": "2027-01-25",
+      "period_to": "2027-01-31",
+      "units": 313.0,
+      "rate": 0.25,
+      "amount": 78.25
+    },
+    {
+      "retailer": "Cornerstone C-Store #129",
+      "description": "625ml free fill - new store",
+      "program_type": "FREE",
+      "period_from": "2027-01-11",
+      "period_to": "2027-02-07",
+      "units": 1086.0,
+      "rate": 0.5,
+      "amount": 543.0
+    },
+    {
+      "retailer": "Bayview Supermarkets #593",
+      "description": "12-pack endcap display fee",
+      "program_type": "POP",
+      "period_from": "2027-02-08",
+      "period_to": "2027-03-07",
+      "units": null,
+      "rate": null,
+      "amount": 750.0
+    },
+    {
+      "retailer": "Sunbelt Markets",
+      "description": "12-pack distributor sell-in",
+      "program_type": "SELL",
+      "period_from": "2027-02-22",
+      "period_to": "2027-02-28",
+      "units": 3935.0,
+      "rate": 0.5,
+      "amount": 1967.5
+    },
+    {
+      "retailer": "ValuePlus Drug",
+      "description": "21oz endcap display fee",
+      "program_type": "POP",
+      "period_from": "2027-03-01",
+      "period_to": "2027-03-07",
+      "units": null,
+      "rate": null,
+      "amount": 500.0
+    },
+    {
+      "retailer": "Summit Fuel Stops #858",
+      "description": "21oz scan-based allowance",
+      "program_type": "SCAN",
+      "period_from": "2027-02-01",
+      "period_to": "2027-02-14",
+      "units": 3534.0,
+      "rate": 0.35,
+      "amount": 1236.9
+    }
+  ]
+}

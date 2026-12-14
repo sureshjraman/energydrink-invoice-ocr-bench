@@ -1,0 +1,82 @@
+{
+  "vendor_name": "Metro Beverage Distributors LLC",
+  "invoice_number": "MBD-270341",
+  "invoice_date": "2027-03-31",
+  "bill_to": "Electrolit USA",
+  "currency": "USD",
+  "subtotal": 12539.5,
+  "tax": null,
+  "total": 12539.5,
+  "lines": [
+    {
+      "retailer": "ValuePlus Drug",
+      "description": "21oz scan-based allowance",
+      "program_type": "SCAN",
+      "period_from": "2027-04-19",
+      "period_to": "2027-04-25",
+      "units": 135.0,
+      "rate": 1.25,
+      "amount": 168.75
+    },
+    {
+      "retailer": "Harbor Foods",
+      "description": "625ml bill-back allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-04-05",
+      "period_to": "2027-05-02",
+      "units": 1490.0,
+      "rate": 0.5,
+      "amount": 745.0
+    },
+    {
+      "retailer": "Summit Fuel Stops",
+      "description": "12-pack slotting fee new ite",
+      "program_type": "SLOT",
+      "period_from": "2027-03-08",
+      "period_to": "2027-03-21",
+      "units": null,
+      "rate": null,
+      "amount": 3250.5
+    },
+    {
+      "retailer": "Cornerstone C-Store #987",
+      "description": "12-pack bill-back allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-04-05",
+      "period_to": "2027-04-18",
+      "units": 1821.0,
+      "rate": 0.75,
+      "amount": 1365.75
+    },
+    {
+      "retailer": "Northstar Pharmacy",
+      "description": "21oz endcap display fee",
+      "program_type": "POP",
+      "period_from": "2027-04-05",
+      "period_to": "2027-05-02",
+      "units": null,
+      "rate": null,
+      "amount": 3250.5
+    },
+    {
+      "retailer": "Northstar Pharmacy #880",
+      "description": "12-pack slotting - new sku p",
+      "program_type": "SLOT",
+      "period_from": "2027-04-19",
+      "period_to": "2027-05-02",
+      "units": null,
+      "rate": null,
+      "amount": 1500.0
+    },
+    {
+      "retailer": "Northstar Pharmacy #762",
+      "description": "12-pack free goods fill",
+      "program_type": "FREE",
+      "period_from": "2027-03-08",
+      "period_to": "2027-03-14",
+      "units": 2259.0,
+      "rate": 1.0,
+      "amount": 2259.0
+    }
+  ]
+}

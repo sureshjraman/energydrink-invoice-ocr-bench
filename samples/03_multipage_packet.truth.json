@@ -1,0 +1,612 @@
+{
+  "vendor_name": "Lone Star Beverage Co.",
+  "invoice_number": "LSB-2027-0412",
+  "invoice_date": "2027-04-12",
+  "bill_to": "Electrolit USA",
+  "currency": "USD",
+  "subtotal": 108128.4,
+  "tax": null,
+  "total": 108128.4,
+  "lines": [
+    {
+      "retailer": "Sunbelt Markets",
+      "description": "12-pack food show booth",
+      "program_type": "POP",
+      "period_from": "2027-03-15",
+      "period_to": "2027-03-28",
+      "units": null,
+      "rate": null,
+      "amount": 750.0
+    },
+    {
+      "retailer": "QuickStop Convenience",
+      "description": "Zero 625ml free goods fill",
+      "program_type": "FREE",
+      "period_from": "2027-02-01",
+      "period_to": "2027-02-28",
+      "units": 1641.0,
+      "rate": 0.75,
+      "amount": 1230.75
+    },
+    {
+      "retailer": "Harbor Foods #697",
+      "description": "21oz bill-back allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-03-15",
+      "period_to": "2027-04-11",
+      "units": 2509.0,
+      "rate": 0.35,
+      "amount": 878.15
+    },
+    {
+      "retailer": "Northstar Pharmacy #358",
+      "description": "12-pack slotting fee new ite",
+      "program_type": "SLOT",
+      "period_from": "2027-03-01",
+      "period_to": "2027-03-14",
+      "units": null,
+      "rate": null,
+      "amount": 500.0
+    },
+    {
+      "retailer": "Pinecrest Grocers",
+      "description": "21oz scan-based allowance",
+      "program_type": "SCAN",
+      "period_from": "2027-03-22",
+      "period_to": "2027-03-28",
+      "units": 1164.0,
+      "rate": 0.25,
+      "amount": 291.0
+    },
+    {
+      "retailer": "Summit Fuel Stops #527",
+      "description": "Zero 625ml free goods fill",
+      "program_type": "FREE",
+      "period_from": "2027-03-01",
+      "period_to": "2027-03-28",
+      "units": 3292.0,
+      "rate": 0.25,
+      "amount": 823.0
+    },
+    {
+      "retailer": "Summit Fuel Stops #187",
+      "description": "21oz bill-back allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-03-15",
+      "period_to": "2027-04-11",
+      "units": 4636.0,
+      "rate": 0.5,
+      "amount": 2318.0
+    },
+    {
+      "retailer": "FreshWay Grocery #686",
+      "description": "12-pack distributor sell-in",
+      "program_type": "SELL",
+      "period_from": "2027-03-15",
+      "period_to": "2027-04-11",
+      "units": 1123.0,
+      "rate": 1.25,
+      "amount": 1403.75
+    },
+    {
+      "retailer": "Cornerstone C-Store #344",
+      "description": "625ml bill-back allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-02-15",
+      "period_to": "2027-02-28",
+      "units": 793.0,
+      "rate": 0.35,
+      "amount": 277.55
+    },
+    {
+      "retailer": "QuickStop Convenience",
+      "description": "21oz bill-back allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-02-08",
+      "period_to": "2027-02-14",
+      "units": 3909.0,
+      "rate": 1.0,
+      "amount": 3909.0
+    },
+    {
+      "retailer": "Bayview Supermarkets",
+      "description": "12-pack scan rebate",
+      "program_type": "SCAN",
+      "period_from": "2027-03-15",
+      "period_to": "2027-03-21",
+      "units": 4141.0,
+      "rate": 1.25,
+      "amount": 5176.25
+    },
+    {
+      "retailer": "Northstar Pharmacy #678",
+      "description": "Zero 625ml off-invoice allow",
+      "program_type": "PURCH",
+      "period_from": "2027-03-22",
+      "period_to": "2027-04-04",
+      "units": 1567.0,
+      "rate": 1.25,
+      "amount": 1958.75
+    },
+    {
+      "retailer": "FreshWay Grocery",
+      "description": "12-pack bill-back allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-02-22",
+      "period_to": "2027-03-21",
+      "units": 3801.0,
+      "rate": 2.4,
+      "amount": 9122.4
+    },
+    {
+      "retailer": "Summit Fuel Stops #696",
+      "description": "21oz distributor sell-in sup",
+      "program_type": "SELL",
+      "period_from": "2027-02-01",
+      "period_to": "2027-02-28",
+      "units": 1610.0,
+      "rate": 0.75,
+      "amount": 1207.5
+    },
+    {
+      "retailer": "Redwood Food & Drug #520",
+      "description": "12-pack scan-based allowance",
+      "program_type": "SCAN",
+      "period_from": "2027-03-01",
+      "period_to": "2027-03-07",
+      "units": 3551.0,
+      "rate": 0.35,
+      "amount": 1242.85
+    },
+    {
+      "retailer": "FreshWay Grocery",
+      "description": "21oz off-invoice allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-02-15",
+      "period_to": "2027-02-21",
+      "units": 181.0,
+      "rate": 0.25,
+      "amount": 45.25
+    },
+    {
+      "retailer": "Summit Fuel Stops",
+      "description": "21oz free fill - new store",
+      "program_type": "FREE",
+      "period_from": "2027-02-15",
+      "period_to": "2027-02-28",
+      "units": 4098.0,
+      "rate": 0.35,
+      "amount": 1434.3
+    },
+    {
+      "retailer": "Summit Fuel Stops",
+      "description": "Zero 625ml endcap display fe",
+      "program_type": "POP",
+      "period_from": "2027-02-15",
+      "period_to": "2027-02-28",
+      "units": null,
+      "rate": null,
+      "amount": 3250.5
+    },
+    {
+      "retailer": "Cornerstone C-Store #847",
+      "description": "21oz scan-based allowance",
+      "program_type": "SCAN",
+      "period_from": "2027-03-08",
+      "period_to": "2027-03-21",
+      "units": 3783.0,
+      "rate": 0.75,
+      "amount": 2837.25
+    },
+    {
+      "retailer": "Pinecrest Grocers #563",
+      "description": "Zero 625ml free fill - new s",
+      "program_type": "FREE",
+      "period_from": "2027-02-22",
+      "period_to": "2027-03-21",
+      "units": 3761.0,
+      "rate": 1.25,
+      "amount": 4701.25
+    },
+    {
+      "retailer": "FreshWay Grocery #227",
+      "description": "12-pack slotting - new sku p",
+      "program_type": "SLOT",
+      "period_from": "2027-02-08",
+      "period_to": "2027-03-07",
+      "units": null,
+      "rate": null,
+      "amount": 250.0
+    },
+    {
+      "retailer": "Cornerstone C-Store",
+      "description": "625ml scan rebate",
+      "program_type": "SCAN",
+      "period_from": "2027-03-29",
+      "period_to": "2027-04-04",
+      "units": 4005.0,
+      "rate": 2.4,
+      "amount": 9612.0
+    },
+    {
+      "retailer": "Harbor Foods #488",
+      "description": "625ml free fill - new store",
+      "program_type": "FREE",
+      "period_from": "2027-02-15",
+      "period_to": "2027-02-28",
+      "units": 2261.0,
+      "rate": 0.75,
+      "amount": 1695.75
+    },
+    {
+      "retailer": "Pinecrest Grocers",
+      "description": "625ml free goods fill",
+      "program_type": "FREE",
+      "period_from": "2027-03-29",
+      "period_to": "2027-04-11",
+      "units": 2855.0,
+      "rate": 0.75,
+      "amount": 2141.25
+    },
+    {
+      "retailer": "ValuePlus Drug",
+      "description": "625ml distributor sell-in su",
+      "program_type": "SELL",
+      "period_from": "2027-03-08",
+      "period_to": "2027-04-04",
+      "units": 4731.0,
+      "rate": 0.25,
+      "amount": 1182.75
+    },
+    {
+      "retailer": "Bayview Supermarkets #633",
+      "description": "21oz bill-back allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-02-01",
+      "period_to": "2027-02-07",
+      "units": 833.0,
+      "rate": 1.0,
+      "amount": 833.0
+    },
+    {
+      "retailer": "Northstar Pharmacy #126",
+      "description": "12-pack food show booth",
+      "program_type": "POP",
+      "period_from": "2027-02-08",
+      "period_to": "2027-02-21",
+      "units": null,
+      "rate": null,
+      "amount": 1500.0
+    },
+    {
+      "retailer": "QuickStop Convenience",
+      "description": "12-pack circular ad feature",
+      "program_type": "POP",
+      "period_from": "2027-02-01",
+      "period_to": "2027-02-28",
+      "units": null,
+      "rate": null,
+      "amount": 1200.0
+    },
+    {
+      "retailer": "Cornerstone C-Store #664",
+      "description": "12-pack off-invoice allowanc",
+      "program_type": "PURCH",
+      "period_from": "2027-03-22",
+      "period_to": "2027-04-18",
+      "units": 4224.0,
+      "rate": 0.35,
+      "amount": 1478.4
+    },
+    {
+      "retailer": "Lakeside Grocery Co-op",
+      "description": "21oz scan-based allowance",
+      "program_type": "SCAN",
+      "period_from": "2027-03-22",
+      "period_to": "2027-04-18",
+      "units": 4271.0,
+      "rate": 0.75,
+      "amount": 3203.25
+    },
+    {
+      "retailer": "ValuePlus Drug",
+      "description": "625ml sell-in allowance",
+      "program_type": "SELL",
+      "period_from": "2027-03-15",
+      "period_to": "2027-03-28",
+      "units": 3121.0,
+      "rate": 0.5,
+      "amount": 1560.5
+    },
+    {
+      "retailer": "Redwood Food & Drug #510",
+      "description": "12-pack bill-back allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-03-29",
+      "period_to": "2027-04-11",
+      "units": 1766.0,
+      "rate": 0.35,
+      "amount": 618.1
+    },
+    {
+      "retailer": "Bayview Supermarkets",
+      "description": "625ml circular ad feature",
+      "program_type": "POP",
+      "period_from": "2027-03-22",
+      "period_to": "2027-04-04",
+      "units": null,
+      "rate": null,
+      "amount": 250.0
+    },
+    {
+      "retailer": "FreshWay Grocery",
+      "description": "625ml free goods fill",
+      "program_type": "FREE",
+      "period_from": "2027-02-22",
+      "period_to": "2027-03-21",
+      "units": 268.0,
+      "rate": 1.0,
+      "amount": 268.0
+    },
+    {
+      "retailer": "QuickStop Convenience",
+      "description": "Zero 625ml slotting fee new",
+      "program_type": "SLOT",
+      "period_from": "2027-03-29",
+      "period_to": "2027-04-04",
+      "units": null,
+      "rate": null,
+      "amount": 750.0
+    },
+    {
+      "retailer": "Sunbelt Markets",
+      "description": "21oz off-invoice allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-03-22",
+      "period_to": "2027-04-04",
+      "units": 4623.0,
+      "rate": 0.25,
+      "amount": 1155.75
+    },
+    {
+      "retailer": "Pinecrest Grocers #501",
+      "description": "Zero 625ml slotting - new sk",
+      "program_type": "SLOT",
+      "period_from": "2027-03-01",
+      "period_to": "2027-03-07",
+      "units": null,
+      "rate": null,
+      "amount": 1200.0
+    },
+    {
+      "retailer": "Summit Fuel Stops",
+      "description": "12-pack food show booth",
+      "program_type": "POP",
+      "period_from": "2027-03-15",
+      "period_to": "2027-04-11",
+      "units": null,
+      "rate": null,
+      "amount": 500.0
+    },
+    {
+      "retailer": "Bayview Supermarkets #601",
+      "description": "12-pack endcap display fee",
+      "program_type": "POP",
+      "period_from": "2027-03-08",
+      "period_to": "2027-04-04",
+      "units": null,
+      "rate": null,
+      "amount": 1200.0
+    },
+    {
+      "retailer": "QuickStop Convenience #457",
+      "description": "21oz sell-in allowance",
+      "program_type": "SELL",
+      "period_from": "2027-02-15",
+      "period_to": "2027-02-21",
+      "units": 2344.0,
+      "rate": 0.5,
+      "amount": 1172.0
+    },
+    {
+      "retailer": "QuickStop Convenience",
+      "description": "21oz slotting - new sku plac",
+      "program_type": "SLOT",
+      "period_from": "2027-02-22",
+      "period_to": "2027-02-28",
+      "units": null,
+      "rate": null,
+      "amount": 250.0
+    },
+    {
+      "retailer": "Northstar Pharmacy #833",
+      "description": "21oz circular ad feature",
+      "program_type": "POP",
+      "period_from": "2027-02-08",
+      "period_to": "2027-02-14",
+      "units": null,
+      "rate": null,
+      "amount": 1200.0
+    },
+    {
+      "retailer": "Bayview Supermarkets",
+      "description": "12-pack distributor sell-in",
+      "program_type": "SELL",
+      "period_from": "2027-03-01",
+      "period_to": "2027-03-07",
+      "units": 2653.0,
+      "rate": 1.0,
+      "amount": 2653.0
+    },
+    {
+      "retailer": "Cornerstone C-Store #867",
+      "description": "12-pack scan-based allowance",
+      "program_type": "SCAN",
+      "period_from": "2027-03-01",
+      "period_to": "2027-03-07",
+      "units": 2907.0,
+      "rate": 0.75,
+      "amount": 2180.25
+    },
+    {
+      "retailer": "Lakeside Grocery Co-op",
+      "description": "21oz slotting fee new item",
+      "program_type": "SLOT",
+      "period_from": "2027-03-01",
+      "period_to": "2027-03-28",
+      "units": null,
+      "rate": null,
+      "amount": 1200.0
+    },
+    {
+      "retailer": "Northstar Pharmacy",
+      "description": "12-pack distributor sell-in",
+      "program_type": "SELL",
+      "period_from": "2027-03-08",
+      "period_to": "2027-04-04",
+      "units": 4550.0,
+      "rate": 0.75,
+      "amount": 3412.5
+    },
+    {
+      "retailer": "Northstar Pharmacy #301",
+      "description": "21oz bill-back allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-02-01",
+      "period_to": "2027-02-14",
+      "units": 96.0,
+      "rate": 0.25,
+      "amount": 24.0
+    },
+    {
+      "retailer": "Northstar Pharmacy #652",
+      "description": "Zero 625ml endcap display fe",
+      "program_type": "POP",
+      "period_from": "2027-02-15",
+      "period_to": "2027-03-14",
+      "units": null,
+      "rate": null,
+      "amount": 1500.0
+    },
+    {
+      "retailer": "ValuePlus Drug",
+      "description": "12-pack bill-back allowance",
+      "program_type": "PURCH",
+      "period_from": "2027-03-08",
+      "period_to": "2027-03-14",
+      "units": 4349.0,
+      "rate": 0.25,
+      "amount": 1087.25
+    },
+    {
+      "retailer": "ValuePlus Drug",
+      "description": "Zero 625ml bill-back allowan",
+      "program_type": "PURCH",
+      "period_from": "2027-03-08",
+      "period_to": "2027-04-04",
+      "units": 2237.0,
+      "rate": 2.4,
+      "amount": 5368.8
+    },
+    {
+      "retailer": "Lakeside Grocery Co-op #520",
+      "description": "Zero 625ml scan rebate",
+      "program_type": "SCAN",
+      "period_from": "2027-03-01",
+      "period_to": "2027-03-07",
+      "units": 491.0,
+      "rate": 0.35,
+      "amount": 171.85
+    },
+    {
+      "retailer": "Summit Fuel Stops #576",
+      "description": "625ml free goods fill",
+      "program_type": "FREE",
+      "period_from": "2027-03-08",
+      "period_to": "2027-03-14",
+      "units": 1460.0,
+      "rate": 0.5,
+      "amount": 730.0
+    },
+    {
+      "retailer": "ValuePlus Drug",
+      "description": "21oz endcap display fee",
+      "program_type": "POP",
+      "period_from": "2027-02-08",
+      "period_to": "2027-02-14",
+      "units": null,
+      "rate": null,
+      "amount": 1200.0
+    },
+    {
+      "retailer": "Summit Fuel Stops",
+      "description": "12-pack scan-based allowance",
+      "program_type": "SCAN",
+      "period_from": "2027-03-29",
+      "period_to": "2027-04-25",
+      "units": 2409.0,
+      "rate": 0.25,
+      "amount": 602.25
+    },
+    {
+      "retailer": "Cornerstone C-Store",
+      "description": "Zero 625ml circular ad featu",
+      "program_type": "POP",
+      "period_from": "2027-03-08",
+      "period_to": "2027-04-04",
+      "units": null,
+      "rate": null,
+      "amount": 1200.0
+    },
+    {
+      "retailer": "Redwood Food & Drug",
+      "description": "21oz free fill - new store",
+      "program_type": "FREE",
+      "period_from": "2027-03-29",
+      "period_to": "2027-04-25",
+      "units": 152.0,
+      "rate": 0.75,
+      "amount": 114.0
+    },
+    {
+      "retailer": "Summit Fuel Stops",
+      "description": "625ml free goods fill",
+      "program_type": "FREE",
+      "period_from": "2027-02-01",
+      "period_to": "2027-02-07",
+      "units": 4472.0,
+      "rate": 1.0,
+      "amount": 4472.0
+    },
+    {
+      "retailer": "Lakeside Grocery Co-op",
+      "description": "12-pack off-invoice allowanc",
+      "program_type": "PURCH",
+      "period_from": "2027-03-29",
+      "period_to": "2027-04-11",
+      "units": 1467.0,
+      "rate": 0.75,
+      "amount": 1100.25
+    },
+    {
+      "retailer": "Redwood Food & Drug",
+      "description": "12-pack off-invoice allowanc",
+      "program_type": "PURCH",
+      "period_from": "2027-03-08",
+      "period_to": "2027-04-04",
+      "units": 2034.0,
+      "rate": 1.0,
+      "amount": 2034.0
+    },
+    {
+      "retailer": "Pinecrest Grocers #861",
+      "description": "Zero 625ml food show booth",
+      "program_type": "POP",
+      "period_from": "2027-03-01",
+      "period_to": "2027-03-14",
+      "units": null,
+      "rate": null,
+      "amount": 2500.0
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "vendor_name": "Great Lakes Beverage Supply Inc.",
+  "invoice_number": "GLB-11873-1",
+  "invoice_date": "2027-01-15",
+  "bill_to": "Electrolit USA",
+  "currency": "USD",
+  "subtotal": 11686.0,
+  "tax": 671.95,
+  "total": 12357.95,
+  "lines": [
+    {
+      "retailer": "Pinecrest Grocers",
+      "description": "21oz free fill - new store",
+      "program_type": "FREE",
+      "period_from": "2026-11-23",
+      "period_to": "2026-12-20",
+      "units": 4672.0,
+      "rate": 1.25,
+      "amount": 5840.0
+    },
+    {
+      "retailer": "Redwood Food & Drug",
+      "description": "Zero 625ml slotting - new sk",
+      "program_type": "SLOT",
+      "period_from": "2026-12-07",
+      "period_to": "2026-12-13",
+      "units": null,
+      "rate": null,
+      "amount": 750.0
+    },
+    {
+      "retailer": "QuickStop Convenience",
+      "description": "21oz off-invoice allowance",
+      "program_type": "PURCH",
+      "period_from": "2026-11-09",
+      "period_to": "2026-11-15",
+      "units": 3367.0,
+      "rate": 0.5,
+      "amount": 1683.5
+    },
+    {
+      "retailer": "Pinecrest Grocers #796",
+      "description": "21oz endcap display fee",
+      "program_type": "POP",
+      "period_from": "2026-11-23",
+      "period_to": "2026-12-06",
+      "units": null,
+      "rate": null,
+      "amount": 1500.0
+    },
+    {
+      "retailer": "Sunbelt Markets #767",
+      "description": "Zero 625ml free goods fill",
+      "program_type": "FREE",
+      "period_from": "2026-12-14",
+      "period_to": "2027-01-10",
+      "units": 971.0,
+      "rate": 0.75,
+      "amount": 728.25
+    },
+    {
+      "retailer": "Summit Fuel Stops #205",
+      "description": "12-pack free goods fill",
+      "program_type": "FREE",
+      "period_from": "2026-11-02",
+      "period_to": "2026-11-29",
+      "units": 4737.0,
+      "rate": 0.25,
+      "amount": 1184.25
+    }
+  ]
+}

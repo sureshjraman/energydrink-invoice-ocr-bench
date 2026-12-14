@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+results/
+.pytest_cache/
+.streamlit/secrets.toml
+# real invoices stay local; put them here
+private_invoices/
